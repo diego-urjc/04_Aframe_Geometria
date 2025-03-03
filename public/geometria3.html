@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+    <script src="movedor.js"></script>
+    <script src="cambiador.js"></script>
+  </head>
+  <body>
+    <a-scene>
+      <a-entity position="-1 0.5 -3"
+        movedor="periodo: 2000; movimiento: -1 1 0"
+        cambiador="periodo: 2000; movimiento: -0.2 0.2 0"
+        geometry="primitive: cylinder" material="color: red"></a-entity>
+      <a-entity position="0 2.5 -3"
+        movedor="periodo: 3000; movimiento: 0 1 0"
+        cambiador="periodo: 500; movimiento: -0.1 0.2 0"
+        geometry="primitive: cylinder" material="color: green"></a-entity>
+      <a-entity position="1 0.5 -3"
+        cambiador="periodo: 2000; movimiento: -0.2 0.2 0"
+        geometry="primitive: box" material="color: blue"></a-entity>
+    </a-scene>
+  </body>
+</html>
