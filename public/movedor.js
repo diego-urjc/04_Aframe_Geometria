@@ -1,6 +1,6 @@
 AFRAME.registerComponent('movedor', {
     schema: {
-        periodo: { type: 'number', default: 1000 },
+        periodo: { type: 'number', default: 1000 }, //parametro
         movimiento: { type: 'vec3', default: { x: 0, y: 0, z: 0 } }
     },
 
